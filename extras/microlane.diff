@@ -1,0 +1,159 @@
+diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/config.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/config.py
+index ed12a27..7c22de0 100644
+--- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/config.py
++++ b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/config.py
+@@ -3,6 +3,5 @@ CONFIG_OVERLAY = {
+         "met1": 1,
+         "met2": 1,
+         "met3": 2,
+-        "met4": 2,
+     }
+ }
+diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
+index 761ea38..4055fb2 100644
+--- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
++++ b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
+@@ -63,6 +63,72 @@ FLOORPLANS = {
+         ],
+         "lef_bbox_obstructions": ["Nwell", "Pwell", "Metal1", "Metal2", "Metal3"],
+         "lef_separate_obstructions": ["Metal4"],
+-    }
++    },
++    "micro": {
++        "die_size": (151200, 66640),
++        "core_origin": (3360, 3920),
++        "site_size": (560, 3920),
++        "site_grid": (258, 15),
++        "tap_distance_sites": 35,
++        "power_nets": ["VPWR"],
++        "ground_nets": ["VGND"],
++        "axes": {
++            "row": (8, (0, 7840)),
++            "stripe_h": (2, (72240, 0)),
++            "stripe_v": (2, (0, 30240)),
++            "via_h": (3, (520, 0)),
++            "via_v": (3, (0, 520)),
++            "pin": (18, (0, 3360)),
++        },
++        "lists": {
++            "tt_pins": (
++                ["clk", "rst_n"]
++                + [
++                    f"{port}[{i}]"
++                    for port in ("ui_in", "uo_out")
++                    for i in range(8)
++                ]
++            ),
++        },
++        "rects": [
++            ("PR_bndry", ((0, 0), (151200, 66640)), [], "die_size"),
++            ("Metal1", ((3360, 7540), (147840, 8140)), ["row"], "VPWR"),
++            ("Metal1", ((3360, 3620), (147840, 4220)), ["row"], "VGND"),
++            ("Via1", ((37470, 7710), (37730, 7970)), ["row", "stripe_h", "via_h"], "VPWR"),
++            ("Via1", ((39630, 3790), (39890, 4050)), ["row", "stripe_h", "via_h"], "VGND"),
++            ("Metal2", ((37320, 3620), (38920, 63020)), ["stripe_h"], "VPWR"),
++            ("Metal2", ((39480, 3620), (41080, 63020)), ["stripe_h"], "VGND"),
++            ("Via2", ((37470, 15870), (37730, 16130)), ["stripe_v", "stripe_h", "via_v", "via_h"], "VPWR"),
++            ("Via2", ((39890, 19230), (39890, 19490)), ["stripe_v", "stripe_h", "via_v", "via_h"], "VGND"),
++            ("Metal3", ((3360, 15720), (147840, 17320)), ["stripe_v"], "VPWR"),
++            ("Metal3", ((3360, 19080), (147840, 20680)), ["stripe_v"], "VGND"),
++            ("Metal3", ((149940, 4610), (151200, 4910)), ["pin"], "tt_pins"),
++        ],
++        "texts": [
++            ("Metal2_Label", (38120, 33320), ["stripe_h"], "VPWR", 1.12),
++            ("Metal2_Label", (40280, 33320), ["stripe_h"], "VGND", 1.12),
++            ("Metal3_Label", (75600, 16520), ["stripe_v"], "VPWR", 1.12),
++            ("Metal3_Label", (75600, 19880), ["stripe_v"], "VGND", 1.12),
++            ("Metal3_Label", (150700, 4760), ["pin"], "tt_pins", 0.28),
++        ],
++        "ports": [
++            ("Metal3", (149800, 4760), ["pin"], "tt_pins", "default"),
++        ],
++        "lef_units_per_micron": 1000,
++        "lef_ports": [
++            ("Metal2", ((37320, 3620), (38920, 63020)), ["stripe_h"], "VPWR"),
++            ("Metal2", ((39480, 3620), (41080, 63020)), ["stripe_h"], "VGND"),
++            ("Metal3", ((3360, 15720), (147840, 17320)), ["stripe_v"], "VPWR"),
++            ("Metal3", ((3360, 19080), (147840, 20680)), ["stripe_v"], "VGND"),
++            ("Metal3", ((150200, 4610), (151200, 4910)), ["pin"], "tt_pins"),
++        ],
++        "lef_obstructions": [
++            ("Nwell", ((2930, 3490), (148270, 63150))),
++            ("Pwell", ((2930, 3490), (148270, 63150))),
++            ("Metal1", ((3360, 3620), (147840, 63020))),
++        ],
++        "lef_bbox_obstructions": ["Nwell", "Pwell", "Metal1", "Metal2"],
++        "lef_separate_obstructions": ["Metal3"],
++    },
+ }
+ # fmt: on
+diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/layers.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/layers.py
+index 1ee3e19..0a71c26 100644
+--- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/layers.py
++++ b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/layers.py
+@@ -3,15 +3,13 @@ LAYERS = {
+     "Metal1": (34, 0),
+     "Via1": (35, 0),
+     "Metal2": (36, 0),
++    "Metal2_Label": (36, 10),
+     "Via2": (38, 0),
+     "Metal3": (42, 0),
+-    "Via3": (40, 0),
+-    "Metal4": (46, 0),
+-    "Metal4_Label": (46, 10),
++    "Metal3_Label": (42, 10),
+     # layers repurposed for debug overlays
+     "air_wire": (81, 0),  # Metal5
+     "Metal1.blockage": (34, 5),  # Metal1_BLK
+     "Metal2.blockage": (36, 5),  # Metal2_BLK
+     "Metal3.blockage": (42, 5),  # Metal3_BLK
+-    "Metal4.blockage": (46, 5),  # Metal4_BLK
+ }
+diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/routing_grid.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/routing_grid.py
+index e1d027d..650a48c 100644
+--- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/routing_grid.py
++++ b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/routing_grid.py
+@@ -2,19 +2,17 @@ ROUTING_GRID = {
+     "layers": {
+         "Metal2": ((560, 280, 280), (560, 280, 280), "vertical"),
+         "Metal3": ((560, 280, 280), (560, 280, 280), "horizontal"),
+-        "Metal4": ((560, 280, 280), (560, 280, 280), "vertical"),
+     },
+     "vias": {
+         "Via2": ((280, 380), (260, 260), (380, 280)),
+-        "Via3": ((380, 320), (260, 260), (280, 380)),
+     },
+-    "order": ["Metal2", "Via2", "Metal3", "Via3", "Metal4"],
++    "order": ["Metal2", "Via2", "Metal3"],
+     "pin_access": {
+         "Metal1": {
+             "default": [("Metal2", 380, 280), ("Via1", 260, 260)],
+         },
+-        "Metal4": {
+-            "default": [("Metal4", 280, 280)],
++        "Metal3": {
++            "default": [("Metal3", 280, 280)],
+         },
+     },
+ }
+diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/rules.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/rules.py
+index c74c182..cb4a080 100644
+--- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/rules.py
++++ b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/rules.py
+@@ -2,16 +2,13 @@ RULES = {
+     "grid_unit": {
+         "Metal2": 5,
+         "Metal3": 5,
+-        "Metal4": 5,
+     },
+     "min_spacing": {
+         "Metal2": 280,
+         "Metal3": 280,
+-        "Metal4": 280,
+     },
+     "min_area": {
+         "Metal2": 144400,
+         "Metal3": 144400,
+-        "Metal4": 144400,
+     },
+ }

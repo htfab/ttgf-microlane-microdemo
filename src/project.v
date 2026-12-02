@@ -1,23 +1,35 @@
-/*
- * Copyright (c) 2026 Your Name
- * SPDX-License-Identifier: Apache-2.0
- */
-
 `default_nettype none
 
-module tt_um_example (
-    input  wire       VGND,
-    input  wire       VDPWR,    // 3.3v core power supply
-//    input  wire       VAPWR,    // second analog power supply (VAA)
+module tt_um_microlane_microdemo (
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
-    input  wire [7:0] uio_in,   // IOs: Input path
-    output wire [7:0] uio_out,  // IOs: Output path
-    output wire [7:0] uio_oe,   // IOs: Enable path (active high: 0=input, 1=output)
-    inout  wire [7:0] ua,       // Analog pins, only ua[5:0] can be used
-    input  wire       ena,      // always 1 when the design is powered, so you can ignore it
     input  wire       clk,      // clock
     input  wire       rst_n     // reset_n - low to reset
 );
+
+reg [1:0] counter;
+
+always @(posedge clk) begin
+    if (~rst_n) begin
+        counter <= 0;
+    end else if (counter < 2) begin
+        counter <= counter + 1;
+    end else begin
+        counter <= 0;
+    end
+end
+
+reg [7:0] out;
+
+always_comb begin
+    case(counter)
+         0: out = 8'b00001001;
+         1: out = 8'b00010010;
+         2: out = 8'b00100100;
+         default: out = 8'b00000000;
+    endcase
+end
+
+assign uo_out = out;
 
 endmodule

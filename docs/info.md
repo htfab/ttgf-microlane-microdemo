@@ -1,20 +1,17 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+This is a demo project for the [microlane](https://github.com/htfab/microlane) flow
+targeting a gf180mcu microtile.
+
+Since microtiles have only two usable routing layers and microlane has very basic
+placement & routing algorithms, it only works with a super simple Verilog project
+and needs a lot of config tweaking and iteration for the right random seed.
+But at least it's possible to get a working proof of concept.
 
 ## How to test
 
-Explain how to use your project
+Select the project and provide a slow clock (say, 5 Hz).
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None
