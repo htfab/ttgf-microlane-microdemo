@@ -10,10 +10,10 @@ index ed12a27..7c22de0 100644
      }
  }
 diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
-index 761ea38..589fc0c 100644
+index 761ea38..dbacbc6 100644
 --- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
 +++ b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
-@@ -63,6 +63,72 @@ FLOORPLANS = {
+@@ -63,6 +63,77 @@ FLOORPLANS = {
          ],
          "lef_bbox_obstructions": ["Nwell", "Pwell", "Metal1", "Metal2", "Metal3"],
          "lef_separate_obstructions": ["Metal4"],
@@ -58,6 +58,11 @@ index 761ea38..589fc0c 100644
 +            ("Metal3", ((3360, 15720), (147840, 17320)), ["stripe_v"], "VPWR"),
 +            ("Metal3", ((3360, 19080), (147840, 20680)), ["stripe_v"], "VGND"),
 +            ("Metal3", ((149940, 4610), (151200, 4910)), ["pin"], "tt_pins"),
++            ("Metal2_Label", ((37320, 3620), (38920, 63020)), ["stripe_h"], "VPWR"),
++            ("Metal2_Label", ((39480, 3620), (41080, 63020)), ["stripe_h"], "VGND"),
++            ("Metal3_Label", ((3360, 15720), (147840, 17320)), ["stripe_v"], "VPWR"),
++            ("Metal3_Label", ((3360, 19080), (147840, 20680)), ["stripe_v"], "VGND"),
++            ("Metal3_Label", ((149940, 4610), (151200, 4910)), ["pin"], "tt_pins"),
 +        ],
 +        "texts": [
 +            ("Metal2_Label", (38120, 33320), ["stripe_h"], "VPWR", 1.12),
