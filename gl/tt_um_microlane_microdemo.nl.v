@@ -24,9 +24,9 @@ wire _net_31_;
 wire _net_32_;
 wire _net_33_;
 wire _net_35_;
-wire \out[0] ;
-wire \out[1] ;
-wire \out[2] ;
+wire \out[3] ;
+wire \out[4] ;
+wire \out[5] ;
 wire _net_0_;
 wire _net_40_;
 wire _net_41_;
@@ -88,7 +88,7 @@ gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_15_ (.A1(_net_24_),
     .A2(_net_25_),
     .Z(_net_26_));
 gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_16_ (.I(_net_26_),
-    .ZN(\out[0] ));
+    .ZN(\out[3] ));
 gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_17_ (.A1(_net_24_),
     .A2(_net_28_),
     .Z(_net_29_));
@@ -104,30 +104,30 @@ gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_21_ (.I(_net_30_),
 gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_22_ (.A1(_net_52_),
     .A2(_net_33_),
     .Z(_net_35_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_23_ (.I(\out[0] ),
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_23_ (.I(\out[3] ),
     .ZN(_net_53_));
 gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_24_ (.A1(_net_53_),
     .A2(_net_35_),
-    .Z(\out[2] ));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_25_ (.I(\out[0] ),
+    .Z(\out[5] ));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_25_ (.I(\out[3] ),
     .ZN(_net_54_));
 gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_26_ (.A1(_net_54_),
     .A2(_net_30_),
-    .Z(\out[1] ));
+    .Z(\out[4] ));
 gf180mcu_fd_sc_mcu7t5v0__xor2_1 _inst_27_ (.A1(_net_24_),
     .A2(_net_25_),
     .Z(_net_18_));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_28_ (.I(\out[0] ),
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_28_ (.I(\out[3] ),
     .Z(uo_out[0]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_29_ (.I(\out[0] ),
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_29_ (.I(\out[3] ),
     .Z(uo_out[3]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_30_ (.I(\out[1] ),
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_30_ (.I(\out[4] ),
     .Z(uo_out[1]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_31_ (.I(\out[1] ),
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_31_ (.I(\out[4] ),
     .Z(uo_out[4]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_32_ (.I(\out[2] ),
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_32_ (.I(\out[5] ),
     .Z(uo_out[2]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_33_ (.I(\out[2] ),
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_33_ (.I(\out[5] ),
     .Z(uo_out[5]));
 gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_34_ (.I(_net_0_),
     .Z(uo_out[6]));

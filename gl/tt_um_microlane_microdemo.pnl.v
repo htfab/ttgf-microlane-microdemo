@@ -28,9 +28,9 @@ wire _net_31_;
 wire _net_32_;
 wire _net_33_;
 wire _net_35_;
-wire \out[0] ;
-wire \out[1] ;
-wire \out[2] ;
+wire \out[3] ;
+wire \out[4] ;
+wire \out[5] ;
 wire _net_0_;
 wire _net_40_;
 wire _net_41_;
@@ -160,7 +160,7 @@ gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_16_ (.VDD(VPWR),
     .VPW(VGND),
     .VSS(VGND),
     .I(_net_26_),
-    .ZN(\out[0] ));
+    .ZN(\out[3] ));
 gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_17_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
@@ -204,7 +204,7 @@ gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_23_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[0] ),
+    .I(\out[3] ),
     .ZN(_net_53_));
 gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_24_ (.VDD(VPWR),
     .VNW(VPWR),
@@ -212,12 +212,12 @@ gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_24_ (.VDD(VPWR),
     .VSS(VGND),
     .A1(_net_53_),
     .A2(_net_35_),
-    .Z(\out[2] ));
+    .Z(\out[5] ));
 gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_25_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[0] ),
+    .I(\out[3] ),
     .ZN(_net_54_));
 gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_26_ (.VDD(VPWR),
     .VNW(VPWR),
@@ -225,7 +225,7 @@ gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_26_ (.VDD(VPWR),
     .VSS(VGND),
     .A1(_net_54_),
     .A2(_net_30_),
-    .Z(\out[1] ));
+    .Z(\out[4] ));
 gf180mcu_fd_sc_mcu7t5v0__xor2_1 _inst_27_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
@@ -237,37 +237,37 @@ gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_28_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[0] ),
+    .I(\out[3] ),
     .Z(uo_out[0]));
 gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_29_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[0] ),
+    .I(\out[3] ),
     .Z(uo_out[3]));
 gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_30_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[1] ),
+    .I(\out[4] ),
     .Z(uo_out[1]));
 gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_31_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[1] ),
+    .I(\out[4] ),
     .Z(uo_out[4]));
 gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_32_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[2] ),
+    .I(\out[5] ),
     .Z(uo_out[2]));
 gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_33_ (.VDD(VPWR),
     .VNW(VPWR),
     .VPW(VGND),
     .VSS(VGND),
-    .I(\out[2] ),
+    .I(\out[5] ),
     .Z(uo_out[5]));
 gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_34_ (.VDD(VPWR),
     .VNW(VPWR),

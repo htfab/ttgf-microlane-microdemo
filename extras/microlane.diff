@@ -10,7 +10,7 @@ index ed12a27..7c22de0 100644
      }
  }
 diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
-index 761ea38..4055fb2 100644
+index 761ea38..589fc0c 100644
 --- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
 +++ b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/floorplans.py
 @@ -63,6 +63,72 @@ FLOORPLANS = {
@@ -54,7 +54,7 @@ index 761ea38..4055fb2 100644
 +            ("Metal2", ((37320, 3620), (38920, 63020)), ["stripe_h"], "VPWR"),
 +            ("Metal2", ((39480, 3620), (41080, 63020)), ["stripe_h"], "VGND"),
 +            ("Via2", ((37470, 15870), (37730, 16130)), ["stripe_v", "stripe_h", "via_v", "via_h"], "VPWR"),
-+            ("Via2", ((39890, 19230), (39890, 19490)), ["stripe_v", "stripe_h", "via_v", "via_h"], "VGND"),
++            ("Via2", ((39630, 19230), (39890, 19490)), ["stripe_v", "stripe_h", "via_v", "via_h"], "VGND"),
 +            ("Metal3", ((3360, 15720), (147840, 17320)), ["stripe_v"], "VPWR"),
 +            ("Metal3", ((3360, 19080), (147840, 20680)), ["stripe_v"], "VGND"),
 +            ("Metal3", ((149940, 4610), (151200, 4910)), ["pin"], "tt_pins"),
