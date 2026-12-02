@@ -4,9 +4,7 @@ This is a demo project for the [microlane](https://github.com/htfab/microlane) f
 targeting a gf180mcu microtile.
 
 Since microtiles have only two usable routing layers and microlane has very basic
-placement & routing algorithms, it only works with a super simple Verilog project
-and needs a lot of config tweaking and iteration for the right random seed.
-But at least it's possible to get a working proof of concept.
+placement & routing algorithms, it only works with a super simple Verilog project.
 
 ## How to test
 

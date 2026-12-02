@@ -1,3 +1,33 @@
+diff --git a/src/microlane/impl/placement.py b/src/microlane/impl/placement.py
+index a87ec2d..07a9e9a 100644
+--- a/src/microlane/impl/placement.py
++++ b/src/microlane/impl/placement.py
+@@ -133,6 +133,12 @@ def run_placement(layout):
+                         f"tap_{j}_{i}", tap, (i + 1) * tap_distance, j, tap_width, "N"
+                     )
+ 
++    # microtile hack: add fillers below the power straps to prevent routing issues
++    for j in range(gh):
++        for i in range(8):
++            sites[j][60 + i] += 1
++            sites[j][189 + i] += 1
++
+     # set up adjacency lists
+     net_insts = []
+     net_ports = []
+@@ -311,6 +317,12 @@ def run_placement(layout):
+         for j in range(nsz, osz):
+             sites[gy][gx + j] -= 1
+ 
++    # undo microtile hack: remove dummy fill under power straps
++    for j in range(gh):
++        for i in range(8):
++            sites[j][60 + i] -= 1
++            sites[j][189 + i] -= 1
++
+     # set placement in layout.instances according to inst_pos
+     for i, inst in enumerate(logic_instances):
+         gx, gy = inst_pos[i]
 diff --git a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/config.py b/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/config.py
 index ed12a27..7c22de0 100644
 --- a/src/microlane/tech/gf180mcuD/gf180mcu_fd_sc_mcu7t5v0/config.py

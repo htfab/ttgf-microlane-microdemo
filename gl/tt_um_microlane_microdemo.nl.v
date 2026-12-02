@@ -8,33 +8,11 @@ input clk;
 input rst_n;
 
 wire _net_1_;
-wire _net_15_;
-wire _net_18_;
-wire _net_20_;
-wire _net_21_;
-wire _net_22_;
-wire _net_23_;
-wire _net_24_;
-wire _net_25_;
-wire _net_26_;
-wire _net_28_;
-wire _net_29_;
-wire _net_30_;
-wire _net_31_;
-wire _net_32_;
-wire _net_33_;
-wire _net_35_;
-wire \out[0] ;
-wire \out[1] ;
-wire \out[5] ;
-wire _net_0_;
-wire _net_40_;
-wire _net_41_;
+wire _net_38_;
 wire _net_42_;
 wire _net_43_;
 wire _net_44_;
 wire _net_45_;
-wire _net_46_;
 wire _net_47_;
 wire _net_48_;
 wire _net_49_;
@@ -46,122 +24,301 @@ wire _net_54_;
 wire _net_55_;
 wire _net_56_;
 wire _net_57_;
-wire _net_58_;
+wire _net_59_;
+wire _net_63_;
+wire _net_64_;
+wire _net_65_;
+wire _net_66_;
+wire _net_67_;
+wire _net_68_;
+wire _net_71_;
+wire _net_72_;
+wire _net_73_;
+wire _net_74_;
+wire _net_75_;
+wire _net_76_;
+wire _net_77_;
+wire _net_80_;
+wire _net_81_;
+wire _net_82_;
+wire _net_83_;
+wire _net_84_;
+wire _net_85_;
+wire _net_86_;
+wire _net_87_;
+wire _net_88_;
+wire _net_89_;
+wire _net_90_;
+wire _net_91_;
+wire _net_92_;
+wire \out[0] ;
+wire \out[1] ;
+wire \out[2] ;
+wire \out[3] ;
+wire \out[4] ;
+wire \out[5] ;
+wire _net_0_;
+wire _net_98_;
+wire _net_99_;
+wire _net_100_;
+wire _net_101_;
+wire _net_102_;
+wire _net_103_;
+wire _net_104_;
+wire _net_105_;
+wire _net_106_;
+wire _net_107_;
+wire _net_108_;
+wire _net_109_;
+wire _net_110_;
+wire _net_111_;
+wire _net_112_;
+wire _net_113_;
+wire _net_114_;
+wire _net_115_;
+wire _net_116_;
+wire _net_117_;
+wire _net_118_;
+wire _net_119_;
+wire _net_120_;
+wire _net_121_;
+wire _net_122_;
+wire _net_123_;
+wire _net_124_;
+wire _net_125_;
+wire _net_126_;
+wire _net_127_;
+wire _net_128_;
+wire _net_129_;
+wire _net_130_;
 
 gf180mcu_fd_sc_mcu7t5v0__tiel _inst_0_ (.ZN(_net_0_));
 gf180mcu_fd_sc_mcu7t5v0__tieh _inst_1_ (.Z(_net_1_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_2_ (.I(rst_n),
-    .ZN(_net_15_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_3_ (.I(_net_24_),
-    .ZN(_net_31_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_4_ (.I(_net_25_),
-    .ZN(_net_28_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_5_ (.A1(_net_31_),
-    .A2(_net_28_),
-    .Z(_net_20_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_6_ (.A1(_net_31_),
-    .A2(_net_18_),
-    .Z(_net_21_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_7_ (.I(_net_15_),
-    .ZN(_net_50_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_8_ (.A1(_net_50_),
-    .A2(_net_20_),
-    .Z(_net_22_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_9_ (.I(_net_15_),
-    .ZN(_net_51_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_10_ (.A1(_net_51_),
-    .A2(_net_21_),
-    .Z(_net_23_));
-gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_11_ (.D(_net_23_),
-    .E(_net_46_),
-    .Q(_net_48_));
-gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_12_ (.D(_net_48_),
-    .E(_net_47_),
-    .Q(_net_24_));
-gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_13_ (.D(_net_22_),
-    .E(_net_46_),
-    .Q(_net_49_));
-gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_14_ (.D(_net_49_),
-    .E(_net_47_),
-    .Q(_net_25_));
-gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_15_ (.A1(_net_24_),
-    .A2(_net_25_),
-    .Z(_net_26_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_16_ (.I(_net_26_),
-    .ZN(\out[0] ));
-gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_17_ (.A1(_net_24_),
-    .A2(_net_28_),
-    .Z(_net_29_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_18_ (.I(_net_29_),
-    .ZN(_net_30_));
-gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_19_ (.A1(_net_31_),
-    .A2(_net_25_),
-    .Z(_net_32_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_20_ (.I(_net_32_),
-    .ZN(_net_33_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_21_ (.I(_net_30_),
-    .ZN(_net_52_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_22_ (.A1(_net_52_),
-    .A2(_net_33_),
-    .Z(_net_35_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_23_ (.I(\out[0] ),
-    .ZN(_net_53_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_24_ (.A1(_net_53_),
-    .A2(_net_35_),
-    .Z(\out[5] ));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_25_ (.I(\out[0] ),
-    .ZN(_net_54_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_26_ (.A1(_net_54_),
-    .A2(_net_30_),
-    .Z(\out[1] ));
-gf180mcu_fd_sc_mcu7t5v0__xor2_1 _inst_27_ (.A1(_net_24_),
-    .A2(_net_25_),
-    .Z(_net_18_));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_28_ (.I(\out[0] ),
-    .Z(uo_out[0]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_29_ (.I(\out[0] ),
-    .Z(uo_out[3]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_30_ (.I(\out[1] ),
-    .Z(uo_out[1]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_31_ (.I(\out[1] ),
-    .Z(uo_out[4]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_32_ (.I(\out[5] ),
-    .Z(uo_out[2]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_33_ (.I(\out[5] ),
-    .Z(uo_out[5]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_34_ (.I(_net_0_),
-    .Z(uo_out[6]));
-gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_35_ (.I(_net_0_),
-    .Z(uo_out[7]));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_36_ (.I(clk),
-    .ZN(_net_40_));
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 _inst_37_ (.CLK(_net_40_),
-    .D(_net_45_),
-    .Q(_net_41_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_38_ (.I(_net_41_),
-    .ZN(_net_42_));
-gf180mcu_fd_sc_mcu7t5v0__dffq_1 _inst_39_ (.CLK(clk),
-    .D(rst_n),
-    .Q(_net_43_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_40_ (.I(_net_43_),
-    .ZN(_net_55_));
-gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_41_ (.A1(rst_n),
-    .A2(_net_55_),
-    .Z(_net_44_));
-gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_42_ (.I(_net_41_),
-    .ZN(_net_56_));
-gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_43_ (.A1(_net_56_),
+gf180mcu_fd_sc_mcu7t5v0__xor2_1 _inst_2_ (.A1(_net_55_),
     .A2(_net_44_),
-    .Z(_net_45_));
-gf180mcu_fd_sc_mcu7t5v0__tiel _inst_44_ (.ZN(_net_57_));
-gf180mcu_fd_sc_mcu7t5v0__icgtp_1 _inst_45_ (.CLK(clk),
-    .E(_net_41_),
-    .TE(_net_57_),
-    .Q(_net_46_));
-gf180mcu_fd_sc_mcu7t5v0__tiel _inst_46_ (.ZN(_net_58_));
-gf180mcu_fd_sc_mcu7t5v0__icgtp_1 _inst_47_ (.CLK(clk),
-    .E(_net_42_),
-    .TE(_net_58_),
-    .Q(_net_47_));
+    .Z(_net_47_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_3_ (.I(rst_n),
+    .ZN(_net_38_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_4_ (.I(_net_55_),
+    .ZN(_net_74_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_5_ (.I(_net_56_),
+    .ZN(_net_65_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_6_ (.I(_net_57_),
+    .ZN(_net_48_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_7_ (.A1(_net_65_),
+    .A2(_net_48_),
+    .Z(_net_42_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_8_ (.A1(_net_74_),
+    .A2(_net_42_),
+    .Z(_net_43_));
+gf180mcu_fd_sc_mcu7t5v0__addh_1 _inst_9_ (.A(_net_56_),
+    .B(_net_57_),
+    .CO(_net_44_),
+    .S(_net_45_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_10_ (.A1(_net_43_),
+    .A2(_net_48_),
+    .Z(_net_49_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_11_ (.A1(_net_43_),
+    .A2(_net_45_),
+    .Z(_net_50_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_12_ (.A1(_net_43_),
+    .A2(_net_47_),
+    .Z(_net_51_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_13_ (.I(_net_38_),
+    .ZN(_net_109_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_14_ (.A1(_net_109_),
+    .A2(_net_49_),
+    .Z(_net_52_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_15_ (.I(_net_38_),
+    .ZN(_net_110_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_16_ (.A1(_net_110_),
+    .A2(_net_50_),
+    .Z(_net_53_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_17_ (.I(_net_38_),
+    .ZN(_net_111_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_18_ (.A1(_net_111_),
+    .A2(_net_51_),
+    .Z(_net_54_));
+gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_19_ (.D(_net_54_),
+    .E(_net_104_),
+    .Q(_net_106_));
+gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_20_ (.D(_net_106_),
+    .E(_net_105_),
+    .Q(_net_55_));
+gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_21_ (.D(_net_53_),
+    .E(_net_104_),
+    .Q(_net_107_));
+gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_22_ (.D(_net_107_),
+    .E(_net_105_),
+    .Q(_net_56_));
+gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_23_ (.D(_net_52_),
+    .E(_net_104_),
+    .Q(_net_108_));
+gf180mcu_fd_sc_mcu7t5v0__latq_1 _inst_24_ (.D(_net_108_),
+    .E(_net_105_),
+    .Q(_net_57_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_25_ (.A1(_net_56_),
+    .A2(_net_57_),
+    .Z(_net_75_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_26_ (.A1(_net_55_),
+    .A2(_net_75_),
+    .Z(_net_59_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_27_ (.I(_net_59_),
+    .ZN(\out[0] ));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_28_ (.A1(_net_56_),
+    .A2(_net_48_),
+    .Z(_net_80_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_29_ (.A1(_net_55_),
+    .A2(_net_80_),
+    .Z(_net_63_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_30_ (.I(_net_63_),
+    .ZN(_net_64_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_31_ (.A1(_net_65_),
+    .A2(_net_57_),
+    .Z(_net_66_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_32_ (.A1(_net_55_),
+    .A2(_net_66_),
+    .Z(_net_67_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_33_ (.I(_net_67_),
+    .ZN(_net_68_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_34_ (.A1(_net_65_),
+    .A2(_net_48_),
+    .Z(_net_71_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_35_ (.A1(_net_55_),
+    .A2(_net_71_),
+    .Z(_net_72_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_36_ (.I(_net_72_),
+    .ZN(_net_73_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_37_ (.A1(_net_74_),
+    .A2(_net_75_),
+    .Z(_net_76_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_38_ (.I(_net_76_),
+    .ZN(_net_77_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_39_ (.A1(_net_74_),
+    .A2(_net_80_),
+    .Z(_net_81_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_40_ (.I(_net_81_),
+    .ZN(_net_82_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_41_ (.I(_net_77_),
+    .ZN(_net_112_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_42_ (.A1(_net_112_),
+    .A2(_net_82_),
+    .Z(_net_83_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_43_ (.I(_net_73_),
+    .ZN(_net_113_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_44_ (.A1(_net_113_),
+    .A2(_net_83_),
+    .Z(_net_84_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_45_ (.I(_net_73_),
+    .ZN(_net_114_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_46_ (.A1(_net_114_),
+    .A2(_net_77_),
+    .Z(_net_85_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_47_ (.I(_net_68_),
+    .ZN(_net_115_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_48_ (.A1(_net_115_),
+    .A2(_net_73_),
+    .Z(_net_86_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_49_ (.I(_net_68_),
+    .ZN(_net_116_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_50_ (.A1(_net_116_),
+    .A2(_net_84_),
+    .Z(_net_87_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_51_ (.I(_net_68_),
+    .ZN(_net_117_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_52_ (.A1(_net_117_),
+    .A2(_net_85_),
+    .Z(_net_88_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_53_ (.I(_net_64_),
+    .ZN(_net_118_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_54_ (.A1(_net_118_),
+    .A2(_net_86_),
+    .Z(_net_89_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_55_ (.I(_net_64_),
+    .ZN(_net_119_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_56_ (.A1(_net_119_),
+    .A2(_net_87_),
+    .Z(_net_90_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_57_ (.I(_net_64_),
+    .ZN(_net_120_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_58_ (.A1(_net_120_),
+    .A2(_net_88_),
+    .Z(_net_91_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_59_ (.I(_net_64_),
+    .ZN(_net_121_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_60_ (.A1(_net_121_),
+    .A2(_net_68_),
+    .Z(_net_92_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_61_ (.I(\out[0] ),
+    .ZN(_net_122_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_62_ (.A1(_net_122_),
+    .A2(_net_89_),
+    .Z(\out[3] ));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_63_ (.I(\out[0] ),
+    .ZN(_net_123_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_64_ (.A1(_net_123_),
+    .A2(_net_90_),
+    .Z(\out[5] ));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_65_ (.I(\out[0] ),
+    .ZN(_net_124_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_66_ (.A1(_net_124_),
+    .A2(_net_64_),
+    .Z(\out[1] ));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_67_ (.I(\out[0] ),
+    .ZN(_net_125_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_68_ (.A1(_net_125_),
+    .A2(_net_91_),
+    .Z(\out[4] ));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_69_ (.I(\out[0] ),
+    .ZN(_net_126_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_70_ (.A1(_net_126_),
+    .A2(_net_92_),
+    .Z(\out[2] ));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_71_ (.I(\out[0] ),
+    .Z(uo_out[0]));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_72_ (.I(\out[1] ),
+    .Z(uo_out[1]));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_73_ (.I(\out[2] ),
+    .Z(uo_out[2]));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_74_ (.I(\out[3] ),
+    .Z(uo_out[3]));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_75_ (.I(\out[4] ),
+    .Z(uo_out[4]));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_76_ (.I(\out[5] ),
+    .Z(uo_out[5]));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_77_ (.I(_net_0_),
+    .Z(uo_out[6]));
+gf180mcu_fd_sc_mcu7t5v0__buf_1 _inst_78_ (.I(_net_0_),
+    .Z(uo_out[7]));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_79_ (.I(clk),
+    .ZN(_net_98_));
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 _inst_80_ (.CLK(_net_98_),
+    .D(_net_103_),
+    .Q(_net_99_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_81_ (.I(_net_99_),
+    .ZN(_net_100_));
+gf180mcu_fd_sc_mcu7t5v0__dffq_1 _inst_82_ (.CLK(clk),
+    .D(rst_n),
+    .Q(_net_101_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_83_ (.I(_net_101_),
+    .ZN(_net_127_));
+gf180mcu_fd_sc_mcu7t5v0__or2_1 _inst_84_ (.A1(rst_n),
+    .A2(_net_127_),
+    .Z(_net_102_));
+gf180mcu_fd_sc_mcu7t5v0__inv_1 _inst_85_ (.I(_net_99_),
+    .ZN(_net_128_));
+gf180mcu_fd_sc_mcu7t5v0__and2_1 _inst_86_ (.A1(_net_128_),
+    .A2(_net_102_),
+    .Z(_net_103_));
+gf180mcu_fd_sc_mcu7t5v0__tiel _inst_87_ (.ZN(_net_129_));
+gf180mcu_fd_sc_mcu7t5v0__icgtp_1 _inst_88_ (.CLK(clk),
+    .E(_net_99_),
+    .TE(_net_129_),
+    .Q(_net_104_));
+gf180mcu_fd_sc_mcu7t5v0__tiel _inst_89_ (.ZN(_net_130_));
+gf180mcu_fd_sc_mcu7t5v0__icgtp_1 _inst_90_ (.CLK(clk),
+    .E(_net_100_),
+    .TE(_net_130_),
+    .Q(_net_105_));
 
 endmodule
